@@ -1,2 +1,1 @@
-
 Create branch: practica-inicial.
